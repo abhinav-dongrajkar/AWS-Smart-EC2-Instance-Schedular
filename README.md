@@ -40,17 +40,12 @@ the EC2 `ScheduleUser` tag.
                  Check current time (IST)
                  Evaluate user schedules
                               |
-             +----------------+----------------+
-             |                |                |
-             v                v                v
-          server-1         server-2         server-3
-          Dipraj           Sagar            Prachi
-                              |
-                              v
-                           server-4
-                            Manav
-
-          Lambda execution role authorizes EC2 API calls
+             +----------------+----------------+--------------+
+             |                |                |              |
+             v                v                v              v              
+          server-1         server-2         server-3        server-4                                                   
+          Dipraj           Sagar            Prachi           Manav
+                           
 ```
 
 ## AWS Services and Technologies
@@ -224,6 +219,4 @@ response and EC2 console.
 
 ------------------------------------------------------------------------
 
-*This README describes the project design and setup. Update the
-screenshots, instance IDs, usernames, and test results to match the
-final deployed AWS environment before publishing the repository.*
+
