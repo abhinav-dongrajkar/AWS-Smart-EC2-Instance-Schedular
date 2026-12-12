@@ -27,26 +27,11 @@ The schedules above are configured for Monday through Sunday. Confirm
 the exact spelling of each username in both the Lambda configuration and
 the EC2 `ScheduleUser` tag.
 
-## Architecture
+## 🏗️ Architecture
 
-``` text
-                 Amazon EventBridge Scheduler
-                       Every 5 minutes
-                              |
-                              v
-                    AWS Lambda (Python)
-                         Boto3
-                              |
-                 Check current time (IST)
-                 Evaluate user schedules
-                              |
-             +----------------+----------------+--------------+
-             |                |                |              |
-             v                v                v              v              
-          server-1         server-2         server-3        server-4                                                   
-          Dipraj           Sagar            Prachi           Manav
-                           
-```
+The following diagram illustrates the workflow of the AWS Smart EC2 Scheduler project.
+
+![AWS Smart EC2 Scheduler Architecture](architecture/architecture-diagram.png)
 
 ## AWS Services and Technologies
 
